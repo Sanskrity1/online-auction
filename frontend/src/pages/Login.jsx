@@ -14,10 +14,10 @@ const Login = () => {
 
   const handleLogin = (e) => {
     e.preventDefault();
-    const formData = new FormData();
-    formData.append("email", email);
-    formData.append("password", password);
-    dispatch(login(formData));
+    // const formData = new FormData();
+    // formData.append("email", email);
+    // formData.append("password", password);
+    dispatch(login({email, password}));
   };
 
   useEffect(() => {

@@ -1,0 +1,93 @@
+[
+    {
+        "_id": "68f3db8157ae12cc7df7bfde",
+        "userId": "68c61d988a350574ca48a6d4",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/u06fvfacxn37xurrhq1o",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760811904/MERN_AUCTION_PAYMENT_PROOFS/u06fvfacxn37xurrhq1o.png"
+        },
+        "status": "Settled",
+        "amount": 700,
+        "comment": "700 commission\r\n",
+        "uploadedAt": "2025-10-18T18:25:05.935000",
+        "__v": 0
+    },
+    {
+        "_id": "68f3dd8231bea7e1086014a0",
+        "userId": "68c61d988a350574ca48a6d4",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/d0wwjep5w4ddm7xc3fwe",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760812417/MERN_AUCTION_PAYMENT_PROOFS/d0wwjep5w4ddm7xc3fwe.png"
+        },
+        "status": "Settled",
+        "amount": 50,
+        "comment": "aivnka",
+        "uploadedAt": "2025-10-18T18:33:38.534000",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f7d2bf79383cacc1b2d9",
+        "userId": "68c61d988a350574ca48a6d4",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/bsleqqktmfjgjydmdrpb",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760819153/MERN_AUCTION_PAYMENT_PROOFS/bsleqqktmfjgjydmdrpb.png"
+        },
+        "status": "Settled",
+        "amount": 1.5,
+        "comment": "vfdaz",
+        "uploadedAt": "2025-10-18T20:25:54.425000",
+        "__v": 0
+    },
+    {
+        "_id": "69049f78160ccd0e1c7c70e7",
+        "userId": "690491ef4f3f66984d463ea1",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/p2xcfejd4p6jybymus9t",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761910648/MERN_AUCTION_PAYMENT_PROOFS/p2xcfejd4p6jybymus9t.png"
+        },
+        "status": "Settled",
+        "amount": 10000,
+        "comment": "Im paying my unpaid commission",
+        "uploadedAt": "2025-10-31T11:37:28.862000",
+        "__v": 0
+    },
+    {
+        "_id": "6906cb40b1947451e9bc17d2",
+        "userId": "68c61d988a350574ca48a6d4",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/h42zv1cpyt8zkemdppqv",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762052926/MERN_AUCTION_PAYMENT_PROOFS/h42zv1cpyt8zkemdppqv.png"
+        },
+        "status": "Settled",
+        "amount": 50,
+        "comment": "i paid",
+        "uploadedAt": "2025-11-02T03:08:48.497000",
+        "__v": 0
+    },
+    {
+        "_id": "690c732fd6d947b3e22673b1",
+        "userId": "6904933c07987eee822c47c5",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/qwq7ms8nndwmyysisl5p",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762423598/MERN_AUCTION_PAYMENT_PROOFS/qwq7ms8nndwmyysisl5p.png"
+        },
+        "status": "Settled",
+        "amount": 175,
+        "comment": "payment",
+        "uploadedAt": "2025-11-06T10:06:39.989000",
+        "__v": 0
+    },
+    {
+        "_id": "690ee7658ba2e518cb04d870",
+        "userId": "690c96221a2e034df50077e5",
+        "proof": {
+            "public_id": "MERN_AUCTION_PAYMENT_PROOFS/jilp1qezfxyzzwhittmj",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762584421/MERN_AUCTION_PAYMENT_PROOFS/jilp1qezfxyzzwhittmj.png"
+        },
+        "status": "Settled",
+        "amount": 400,
+        "comment": "i paid",
+        "uploadedAt": "2025-11-08T06:47:01.828000",
+        "__v": 0
+    }
+]

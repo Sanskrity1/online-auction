@@ -1,0 +1,456 @@
+[
+    {
+        "_id": "690492e1160ccd0e1c7c6f4e",
+        "title": "JoyStick",
+        "description": "A joystick is a control device consisting of a stick that pivots on a base and reports its angle or direction to the device it controls.\r\nIt converts physical movement into electrical signals, allowing users to interact with a computer or machine.",
+        "startingBid": 10000,
+        "category": "Electronics",
+        "condition": "New",
+        "currentBid": 15000,
+        "startTime": "Sat Nov 01 2025 00:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Sat Nov 15 2025 00:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/e9fxkwpybplg76vmflrx",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907424/MERN_AUCTION_PLATFORM_AUCTIONS/e9fxkwpybplg76vmflrx.jpg"
+        },
+        "createdBy": "690491ef4f3f66984d463ea1",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 13000,
+                "_id": "6906ca21b1947451e9bc178a"
+            },
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 12000,
+                "_id": "690c8a321a2e034df50074f0"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 13100,
+                "_id": "690c8b401a2e034df5007561"
+            },
+            {
+                "userId": "6904985107987eee822c481f",
+                "userName": "Rajiv Dahal",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg",
+                "amount": 14000,
+                "_id": "690c94861a2e034df5007782"
+            },
+            {
+                "userId": "6904b02bc74485405001a805",
+                "userName": "Shrijal Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg",
+                "amount": 15000,
+                "_id": "690c94ae1a2e034df50077a9"
+            }
+        ],
+        "createdAt": "2025-10-31T10:43:45.713000",
+        "__v": 7,
+        "highestBidder": null
+    },
+    {
+        "_id": "69049769160ccd0e1c7c6faa",
+        "title": "Mouse",
+        "description": "A mouse is an input device used to interact with a computer’s graphical user interface. It allows you to move a pointer (cursor) on the screen and perform actions like clicking, selecting, dragging, and scrolling.",
+        "startingBid": 5000,
+        "category": "Electronics",
+        "condition": "New",
+        "currentBid": 11100,
+        "startTime": "Fri Oct 31 2025 16:49:00 GMT+0545 (Nepal Time)",
+        "endTime": "Sat Nov 01 2025 00:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/jny5euauw7rohhf1fddl",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908584/MERN_AUCTION_PLATFORM_AUCTIONS/jny5euauw7rohhf1fddl.jpg"
+        },
+        "createdBy": "6904973d160ccd0e1c7c6fa3",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904985107987eee822c481f",
+                "userName": "Rajiv Dahal",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg",
+                "amount": 6000,
+                "_id": "6904988307987eee822c4833"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 6500,
+                "_id": "690498a307987eee822c484b"
+            },
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 7000,
+                "_id": "690498dd07987eee822c487f"
+            },
+            {
+                "userId": "6904976e07987eee822c4812",
+                "userName": "Samikshya Mudvari",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif",
+                "amount": 10000,
+                "_id": "690498fe07987eee822c489f"
+            },
+            {
+                "userId": "6904995107987eee822c48af",
+                "userName": "Arju Shrestha",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg",
+                "amount": 8000,
+                "_id": "6904995e07987eee822c48cc"
+            },
+            {
+                "userId": "690499df07987eee822c48de",
+                "userName": "Subu Karanjit",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg",
+                "amount": 8500,
+                "_id": "690499f507987eee822c4901"
+            },
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 11100,
+                "_id": "69049a1e07987eee822c4933"
+            }
+        ],
+        "createdAt": "2025-10-31T11:03:05.452000",
+        "__v": 7,
+        "highestBidder": "6904926907987eee822c47b5"
+    },
+    {
+        "_id": "69049809160ccd0e1c7c6fb9",
+        "title": "Keyboard",
+        "description": "A keyboard is an input device used to enter text, numbers, and commands into a computer or other digital devices.\r\nIt consists of a set of keys that generate electrical signals when pressed, which the computer interprets as characters or actions.",
+        "startingBid": 7000,
+        "category": "Electronics",
+        "condition": "Used",
+        "currentBid": 11000,
+        "startTime": "Fri Oct 31 2025 17:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Sat Nov 01 2025 00:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/x1wtowb0a9alyqpl3mgz",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908744/MERN_AUCTION_PLATFORM_AUCTIONS/x1wtowb0a9alyqpl3mgz.webp"
+        },
+        "createdBy": "690497cf160ccd0e1c7c6fb2",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904995107987eee822c48af",
+                "userName": "Arju Shrestha",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg",
+                "amount": 7100,
+                "_id": "6904a7ced0e1e1117272508f"
+            },
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 7300,
+                "_id": "6904a7fed0e1e111727250b8"
+            },
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 8100,
+                "_id": "6904a8d8d0e1e1117272512c"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 9200,
+                "_id": "6904a933d0e1e1117272517b"
+            },
+            {
+                "userId": "690499df07987eee822c48de",
+                "userName": "Subu Karanjit",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg",
+                "amount": 11000,
+                "_id": "6904aa2dd0e1e111727252cb"
+            }
+        ],
+        "createdAt": "2025-10-31T11:05:45.841000",
+        "__v": 5,
+        "highestBidder": "690499df07987eee822c48de"
+    },
+    {
+        "_id": "690499af160ccd0e1c7c6fec",
+        "title": "CPU",
+        "description": "A CPU (Central Processing Unit) is the primary component of a computer that performs most of the processing inside a computer. It is often called the \"brain\" of the computer because it executes instructions from programs, performs calculations, and manages data flow between other parts of the system.",
+        "startingBid": 1000,
+        "category": "Electronics",
+        "condition": "New",
+        "currentBid": 4000,
+        "startTime": "Fri Oct 31 2025 17:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Sat Nov 01 2025 00:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/fwb0hzcyrvxxwrcxsw1m",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909164/MERN_AUCTION_PLATFORM_AUCTIONS/fwb0hzcyrvxxwrcxsw1m.webp"
+        },
+        "createdBy": "6904995e160ccd0e1c7c6fe5",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904b02bc74485405001a805",
+                "userName": "Shrijal Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg",
+                "amount": 4000,
+                "_id": "6904b051c74485405001a82d"
+            },
+            {
+                "userId": "6904995107987eee822c48af",
+                "userName": "Arju Shrestha",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg",
+                "amount": 1300,
+                "_id": "6904b081c74485405001a848"
+            },
+            {
+                "userId": "690499df07987eee822c48de",
+                "userName": "Subu Karanjit",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg",
+                "amount": 1400,
+                "_id": "6904b09ac74485405001a864"
+            },
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 1600,
+                "_id": "6904b0afc74485405001a87e"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 1650,
+                "_id": "6904b0c6c74485405001a8a5"
+            },
+            {
+                "userId": "6904976e07987eee822c4812",
+                "userName": "Samikshya Mudvari",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif",
+                "amount": 1700,
+                "_id": "6904b0dfc74485405001a8cf"
+            },
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 1800,
+                "_id": "6904b0fbc74485405001a900"
+            },
+            {
+                "userId": "6904985107987eee822c481f",
+                "userName": "Rajiv Dahal",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg",
+                "amount": 2000,
+                "_id": "6904b119c74485405001a934"
+            }
+        ],
+        "createdAt": "2025-10-31T11:12:47.517000",
+        "__v": 8,
+        "highestBidder": "6904b02bc74485405001a805"
+    },
+    {
+        "_id": "6904afbdc74485405001a7e9",
+        "title": "Necklace",
+        "description": "The French Crown Jewels (French: Joyaux de la Couronne de France) and Regalia comprise the crowns, orb, sceptres, diadems and jewels that were symbols of Royal or Imperial power between 752 and 1870. These were worn by many Kings and Queens of France as well as Emperor Napoleon. The set was finally broken up, with most of it sold off in 1885 by the Third Republic. ",
+        "startingBid": 10000,
+        "category": "Jewelry & Watches",
+        "condition": "Used",
+        "currentBid": 11000,
+        "startTime": "Thu Nov 06 2025 16:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Thu Nov 06 2025 20:30:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/l6wuyclal35ep8k78p41",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914809/MERN_AUCTION_PLATFORM_AUCTIONS/l6wuyclal35ep8k78p41.jpg"
+        },
+        "createdBy": "6904af7bc74485405001a7e2",
+        "commissionCalculated": false,
+        "bids": [
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 11000,
+                "_id": "690c8a111a2e034df50074d4"
+            }
+        ],
+        "createdAt": "2025-10-31T12:46:53.429000",
+        "__v": 1,
+        "highestBidder": null
+    },
+    {
+        "_id": "690c89bf1a2e034df50074a5",
+        "title": "PS5",
+        "description": "The PlayStation 5 (PS5) is a home video game console developed by Sony Interactive Entertainment. It was announced as the successor to the PlayStation 4 in April 2019, was launched on November 12, 2020, in Australia, Japan, New Zealand, North America, and South Korea, and was released worldwide a week later. The PS5 is part of the ninth generation of video game consoles, along with Microsoft's Xbox Series X/S consoles, which were released in the same month.",
+        "startingBid": 4000,
+        "category": "Electronics",
+        "condition": "Used",
+        "currentBid": 8000,
+        "startTime": "Thu Nov 06 2025 18:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Thu Nov 06 2025 20:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/w8lohherpsepohsa5vel",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762429374/MERN_AUCTION_PLATFORM_AUCTIONS/w8lohherpsepohsa5vel.jpg"
+        },
+        "createdBy": "690c892c1a2e034df500749a",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 5000,
+                "_id": "690c922a1a2e034df500766e"
+            },
+            {
+                "userId": "6904995107987eee822c48af",
+                "userName": "Arju Shrestha",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg",
+                "amount": 5100,
+                "_id": "690c924e1a2e034df5007690"
+            },
+            {
+                "userId": "690499df07987eee822c48de",
+                "userName": "Subu Karanjit",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg",
+                "amount": 5300,
+                "_id": "690c92771a2e034df50076ad"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 6000,
+                "_id": "690c92e51a2e034df50076dd"
+            },
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 7000,
+                "_id": "690c92fa1a2e034df5007704"
+            },
+            {
+                "userId": "6904976e07987eee822c4812",
+                "userName": "Samikshya Mudvari",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif",
+                "amount": 8000,
+                "_id": "690c930e1a2e034df500772e"
+            }
+        ],
+        "createdAt": "2025-11-06T11:42:55.339000",
+        "__v": 6,
+        "highestBidder": "6904976e07987eee822c4812"
+    },
+    {
+        "_id": "690c915b1a2e034df500763c",
+        "title": "Sofa",
+        "description": "Discover the best sofas in Nepal at Furniture Hub. Choose from a diverse selection of modern, classic, and customizable sofas to suit your living room. Shop high-quality fabric and leather sofas, L-shaped sectionals, bed design, corner sets, hand-carved wooden sofas and more. Enhance your home with unmatched style and comfort.",
+        "startingBid": 10000,
+        "category": "Furniture",
+        "condition": "New",
+        "currentBid": 0,
+        "startTime": "Fri Nov 07 2025 06:00:00 GMT+0545 (Nepal Time)",
+        "endTime": "Sun Nov 09 2025 09:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/imhsggrvduvqalwfefsv",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762431321/MERN_AUCTION_PLATFORM_AUCTIONS/imhsggrvduvqalwfefsv.jpg"
+        },
+        "createdBy": "6904933c07987eee822c47c5",
+        "commissionCalculated": true,
+        "bids": [],
+        "createdAt": "2025-11-06T12:15:23.310000",
+        "__v": 0
+    },
+    {
+        "_id": "690c96901a2e034df50077ee",
+        "title": "Harry Potter Book",
+        "description": "Harry Potter is a series of seven fantasy novels written by British author J. K. Rowling. The novels chronicle the lives of a young wizard, Harry Potter, and his friends, Ron Weasley and Hermione Granger, all of whom are students at Hogwarts School of Witchcraft and Wizardry. The main story arc concerns Harry's conflict with Lord Voldemort, a dark wizard who intends to become immortal, overthrow the wizard governing body known as the Ministry of Magic, and subjugate all wizards and Muggles (non-magical people).",
+        "startingBid": 1200,
+        "category": "Books & Manuscripts",
+        "condition": "New",
+        "currentBid": 8000,
+        "startTime": "Thu Nov 06 2025 18:25:00 GMT+0545 (Nepal Time)",
+        "endTime": "Thu Nov 06 2025 19:00:00 GMT+0545 (Nepal Time)",
+        "image": {
+            "public_id": "MERN_AUCTION_PLATFORM_AUCTIONS/snepdt86szmjqzjgx7mv",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762432654/MERN_AUCTION_PLATFORM_AUCTIONS/snepdt86szmjqzjgx7mv.jpg"
+        },
+        "createdBy": "690c96221a2e034df50077e5",
+        "commissionCalculated": true,
+        "bids": [
+            {
+                "userId": "6904971407987eee822c480a",
+                "userName": "Grishma Shiwakoti",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif",
+                "amount": 2000,
+                "_id": "690c972e1a2e034df5007826"
+            },
+            {
+                "userId": "690496b607987eee822c4802",
+                "userName": "Kriti Bhattarai",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif",
+                "amount": 3000,
+                "_id": "690c97421a2e034df500783c"
+            },
+            {
+                "userId": "6904976e07987eee822c4812",
+                "userName": "Samikshya Mudvari",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif",
+                "amount": 3500,
+                "_id": "690c97551a2e034df5007857"
+            },
+            {
+                "userId": "6904985107987eee822c481f",
+                "userName": "Rajiv Dahal",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg",
+                "amount": 5000,
+                "_id": "690c97721a2e034df5007879"
+            },
+            {
+                "userId": "6904b02bc74485405001a805",
+                "userName": "Shrijal Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg",
+                "amount": 6000,
+                "_id": "690c97891a2e034df500789e"
+            },
+            {
+                "userId": "6904995107987eee822c48af",
+                "userName": "Arju Shrestha",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg",
+                "amount": 6500,
+                "_id": "690c979f1a2e034df50078ca"
+            },
+            {
+                "userId": "690499df07987eee822c48de",
+                "userName": "Subu Karanjit",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg",
+                "amount": 7000,
+                "_id": "690c97b41a2e034df50078fa"
+            },
+            {
+                "userId": "6904926907987eee822c47b5",
+                "userName": "Sanskriti Neupane",
+                "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg",
+                "amount": 8000,
+                "_id": "690c97cc1a2e034df500792e"
+            }
+        ],
+        "createdAt": "2025-11-06T12:37:36.560000",
+        "__v": 8,
+        "highestBidder": "6904926907987eee822c47b5"
+    }
+]

@@ -1,3 +1,4 @@
+
 import { config } from "dotenv";
 import express from "express";
 import cors from "cors";
@@ -18,42 +19,13 @@ config({
   path: "./config/config.env",
 });
 
-const allowedOrigins = [
-  "http://localhost:5173", // your frontend
-  "http://localhost:3000",
-];
-
-// Standard CORS middleware
 app.use(
   cors({
-    origin: (origin, callback) => {
-      if (!origin || allowedOrigins.includes(origin)) {
-        callback(null, origin);
-      } else {
-        callback(new Error("Not allowed by CORS"));
-      }
-    },
+    origin: [process.env.FRONTEND_URL],
+    methods: ["POST", "GET", "PUT", "DELETE"],
     credentials: true,
-    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
-
-// Preflight handler for /api routes
-app.use("/api", (req, res, next) => {
-  if (req.method === "OPTIONS") {
-    const origin = req.headers.origin;
-    if (allowedOrigins.includes(origin)) {
-      res.header("Access-Control-Allow-Origin", origin);
-      res.header("Access-Control-Allow-Methods", "GET,POST,PUT,DELETE,OPTIONS");
-      res.header("Access-Control-Allow-Headers", "Content-Type,Authorization");
-      res.header("Access-Control-Allow-Credentials", "true");
-      return res.sendStatus(200); // crucial: respond to preflight
-    }
-    return res.sendStatus(403);
-  }
-  next();
-});
 
 app.use(cookieParser());
 app.use(express.json());

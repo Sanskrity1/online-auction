@@ -1,0 +1,557 @@
+[
+    {
+        "_id": "68c61cbb8a350574ca48a6c8",
+        "userName": "Sanskriti Neupane",
+        "password": "$2b$10$kzw4h9E7QfrBTEalI98FNOjjm8STqyI82uI4EZ66nOZEuRAHsMGnG",
+        "email": "sanskriti1234@gmail.com",
+        "address": "nepal",
+        "phone": "98172345221",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/n2flqnsjohao31q1ye7b",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1757813947/MERN_AUCTION_PLATFORM_USERS/n2flqnsjohao31q1ye7b.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "ahbchqqbbb12",
+                "bankAccountName": "Sita Shres",
+                "bankName": "Nepal Rastraya Bank"
+            },
+            "paypal": {
+                "paypalEmail": "abcdeef@gmail.com"
+            }
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 30,
+        "createdAt": "2025-09-14T01:39:07.242000",
+        "__v": 0
+    },
+    {
+        "_id": "68c61d988a350574ca48a6d4",
+        "userName": "Agrim",
+        "password": "$2b$10$ATGuL71fren.dWIBrbv7xO5DZMbEJ51yEBgQLscHs2g11asq4vgXy",
+        "email": "agrimsiwakoti5@gmail.com",
+        "address": "canada",
+        "phone": "12312312345",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/xioa5jgzaqnoqwyhfllh",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1757814168/MERN_AUCTION_PLATFORM_USERS/xioa5jgzaqnoqwyhfllh.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1231231234",
+                "bankAccountName": "Riche",
+                "bankName": "Allied Bank"
+            },
+            "easypaisa": {
+                "easypaisaAccountNumber": 1231231234
+            },
+            "paypal": {
+                "paypalEmail": "agrimsiwakoti5@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 50.0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-09-14T01:42:48.042000",
+        "__v": 0
+    },
+    {
+        "_id": "68d6d8bc5e10c81e6b018d89",
+        "userName": "Subu",
+        "password": "$2b$10$u89zm/mt3fg4AokUlT9ipuSSgXZL/d07yi.GscMNP5XSqN9FkonGS",
+        "email": "subu@gmail.com",
+        "address": "patan",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/esh7d3shgvw01kmwsqja",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1758910651/MERN_AUCTION_PLATFORM_USERS/esh7d3shgvw01kmwsqja.png"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-09-26T18:17:32.107000",
+        "__v": 0
+    },
+    {
+        "_id": "68d6dbb6846c9344f38254cc",
+        "userName": "sans",
+        "password": "$2b$10$U6X/cvbHPoyh28qB/CnyzO5RQKqFBezOgxiygq5WBcN9XWTiEOXAm",
+        "email": "sanskriti123@gmail.com",
+        "address": "kult",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/lgpschikz8sfy6xbg9k5",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1758911414/MERN_AUCTION_PLATFORM_USERS/lgpschikz8sfy6xbg9k5.png"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1234567890",
+                "bankAccountName": "sansneupane",
+                "bankName": "NIC Asia Bank"
+            },
+            "paypal": {
+                "paypalEmail": "sans@gmail.com"
+            }
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-09-26T18:30:14.849000",
+        "__v": 0
+    },
+    {
+        "_id": "68efef210b3af2141980a4a5",
+        "userName": "Aarjan Shrestha",
+        "password": "$2b$10$1IPYPIZ.KYmeUeyzjSm5reVG6di4reHgPcyhKYQXeMVPbYMR32j3S",
+        "email": "aarjan@gmail.com",
+        "address": "koteshwor",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/sbia7bq5qf8agxsomkiy",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760554785/MERN_AUCTION_PLATFORM_USERS/sbia7bq5qf8agxsomkiy.png"
+        },
+        "role": "Super Admin",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-15T18:59:45.671000",
+        "__v": 0
+    },
+    {
+        "_id": "68f3da45efbfafe9a8ea7284",
+        "userName": "Aarju Srestha",
+        "password": "$2b$10$Nl5I93wEwLgwXS3ljQvBr.BE68Gfbu0CiLoVC2IyowpYO1MM.Dxaa",
+        "email": "arzushrestha1@gmail.com",
+        "address": "koko",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/oqwdabjobstqiqtmq8u9",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760811588/MERN_AUCTION_PLATFORM_USERS/oqwdabjobstqiqtmq8u9.png"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 15000,
+        "createdAt": "2025-10-18T18:19:49.049000",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f6cae83136c6cbc3cd8f",
+        "userName": "arju",
+        "password": "$2b$10$jzFzw/eLO/cTQcGCTyewO.jmKOdPeH6JxQgei7b.vh53HM0fdxHw6",
+        "email": "arzushrestha819@gmail.com",
+        "address": "akmda",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/ed4odhuewghchugtohsx",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760818889/MERN_AUCTION_PLATFORM_USERS/ed4odhuewghchugtohsx.png"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 1000,
+        "createdAt": "2025-10-18T20:21:30.450000",
+        "__v": 0
+    },
+    {
+        "_id": "690170e42e274bfa8cf5a1fb",
+        "userName": "Sansku",
+        "password": "$2b$10$zal7R.qFlbbyjsM6WTz6hOMuCuoEfDuL9QIe925EV7X/tE7z0Pk.C",
+        "email": "sansku@gmail.com",
+        "address": "akdksc",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/ra6ypu2nfz6vklkggtgy",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761702114/MERN_AUCTION_PLATFORM_USERS/ra6ypu2nfz6vklkggtgy.png"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1234556788",
+                "bankAccountName": "kanckznk",
+                "bankName": "NIC Asia Bank"
+            },
+            "paypal": {
+                "paypalEmail": "jdacksd@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-29T01:41:56.903000",
+        "__v": 0
+    },
+    {
+        "_id": "690491ef4f3f66984d463ea1",
+        "userName": "Ram Bahadur Shrestha",
+        "password": "$2b$10$igR19MCV3J7dDOiAESqy4eoZ.r1vhSs3/c.Hbyra2azaFYWZwDN4i",
+        "email": "rambahadur@gmail.com",
+        "address": "koteshwor",
+        "phone": "9869371666",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/ccl2erhejfa7nzqnk4ye",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907181/MERN_AUCTION_PLATFORM_USERS/ccl2erhejfa7nzqnk4ye.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1234567890",
+                "bankAccountName": "rambahadur",
+                "bankName": "Nabil Bank"
+            },
+            "paypal": {
+                "paypalEmail": "ram@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T10:39:43.047000",
+        "__v": 0
+    },
+    {
+        "_id": "6904926907987eee822c47b5",
+        "userName": "Sanskriti Neupane",
+        "password": "$2b$10$akpoGvDo7chaZpe7cgcNJuvjtWaz1LZ4nRv7o4V9bwOuPnhmkPo9m",
+        "email": "sanskriti.neupane111@gmail.com",
+        "address": "Kaushaltar",
+        "phone": "9869188635",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 2,
+        "moneySpent": 19100,
+        "createdAt": "2025-10-31T10:41:45.377000",
+        "__v": 0
+    },
+    {
+        "_id": "6904933c07987eee822c47c5",
+        "userName": "Aarju Shrestha",
+        "password": "$2b$10$aOCH4sVD1B6L56zCy3LXU.n9MvtDpFzVbQgr3.bFV0kTSjSfvNKd2",
+        "email": "aarju@gmail.com",
+        "address": "Koteshwor",
+        "phone": "1234567891",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/czu4qgscdjz3u8welaua",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907512/MERN_AUCTION_PLATFORM_USERS/czu4qgscdjz3u8welaua.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "01234567890",
+                "bankAccountName": "aarju",
+                "bankName": "NIMB Bank"
+            },
+            "paypal": {
+                "paypalEmail": "aarju@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T10:45:16.041000",
+        "__v": 0
+    },
+    {
+        "_id": "690496b607987eee822c4802",
+        "userName": "Kriti Bhattarai",
+        "password": "$2b$10$MwQ1t1Upe9lk7OHes/s95O3uNKc96N4M7smsfdEKfUAsK4PkmMr02",
+        "email": "kriti@gmail.com",
+        "address": "Koteshwor",
+        "phone": "9869128949",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:00:06.430000",
+        "__v": 0
+    },
+    {
+        "_id": "6904971407987eee822c480a",
+        "userName": "Grishma Shiwakoti",
+        "password": "$2b$10$khhI8iAhnPhWpFwqaxtFz.qIMS9VE4Y6iSmca3lS7hT1NQf6ergbS",
+        "email": "grishma@gmail.com",
+        "address": "Pepsicola",
+        "phone": "9841192752",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:01:40.889000",
+        "__v": 0
+    },
+    {
+        "_id": "6904973d160ccd0e1c7c6fa3",
+        "userName": "Subu Karanjit",
+        "password": "$2b$10$.KkF22aIsqqyuQegUaPmVezfPYLp9UuycBh.ZnK3yhgMfGIv4uuUm",
+        "email": "subu123@gmail.com",
+        "address": "patan",
+        "phone": "1234567899",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/teamthl1s1lqvafyt5bo",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908540/MERN_AUCTION_PLATFORM_USERS/teamthl1s1lqvafyt5bo.png"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "123456666",
+                "bankAccountName": "subu",
+                "bankName": "NIMB Bank"
+            },
+            "paypal": {
+                "paypalEmail": "subu@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 555,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:02:21.552000",
+        "__v": 0
+    },
+    {
+        "_id": "6904976e07987eee822c4812",
+        "userName": "Samikshya Mudvari",
+        "password": "$2b$10$igW7Xz3gm2dziT4N0H8t5eW0dpA0QlqLlBBvF3.UMS3GEYBOkdPFG",
+        "email": "samikshya@gmail.com",
+        "address": "Pepsicola",
+        "phone": "9840347264",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 8000,
+        "createdAt": "2025-10-31T11:03:10.883000",
+        "__v": 0
+    },
+    {
+        "_id": "690497cf160ccd0e1c7c6fb2",
+        "userName": "Sans Neupane",
+        "password": "$2b$10$QsXkSY2r15g7ZYyH.hWXd.NhkYi5YxIvW21IBdmpiKA7V4SCTf1JO",
+        "email": "sansku123@gmail.com",
+        "address": "kausaltar",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/o5zsbggyumfavuxkduzj",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908686/MERN_AUCTION_PLATFORM_USERS/o5zsbggyumfavuxkduzj.png"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1234567890",
+                "bankAccountName": "sansk",
+                "bankName": "NIMB Bank"
+            },
+            "paypal": {
+                "paypalEmail": "sans@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 550,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:04:47.680000",
+        "__v": 0
+    },
+    {
+        "_id": "6904985107987eee822c481f",
+        "userName": "Rajiv Dahal",
+        "password": "$2b$10$yjO0/rJuxVJdgOaQhErV5exwGqFljFqJZPlz2.dwXePMnSalNFo2q",
+        "email": "rajiv@gmail.com",
+        "address": "Kapan",
+        "phone": "9840095855",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:06:57.749000",
+        "__v": 0
+    },
+    {
+        "_id": "6904995107987eee822c48af",
+        "userName": "Arju Shrestha",
+        "password": "$2b$10$JNbr5alcqgV4BXPORp769uF5eJoGmaBJUj4enGXyhesyUkwe7pAOO",
+        "email": "arju@gmail.com",
+        "address": "Kaushaltar",
+        "phone": "0011223344",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:11:13.304000",
+        "__v": 0
+    },
+    {
+        "_id": "6904995e160ccd0e1c7c6fe5",
+        "userName": "Aarju Shrestha",
+        "password": "$2b$10$uOOafKsiKYeTWEBX0Jh6X.p5m6niVYrvSWZbXqF2xSkr4wk3PCONW",
+        "email": "arzushrestha@gmail.com",
+        "address": "koteshwor",
+        "phone": "1234567890",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/jg1f0egb9ljnayxmc9nf",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909086/MERN_AUCTION_PLATFORM_USERS/jg1f0egb9ljnayxmc9nf.png"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "1234567890",
+                "bankAccountName": "mamamama",
+                "bankName": "Himalayan Bank Limited"
+            },
+            "paypal": {
+                "paypalEmail": "pay@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 200,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T11:11:26.839000",
+        "__v": 0
+    },
+    {
+        "_id": "690499df07987eee822c48de",
+        "userName": "Subu Karanjit",
+        "password": "$2b$10$pEEBd9a2kVOIBHIIOmRgNuM02uk1wdGJAZ7gUUSu942v3vAxAzKZK",
+        "email": "subu1@gmail.com",
+        "address": "Patan",
+        "phone": "9803629577",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 11000,
+        "createdAt": "2025-10-31T11:13:35.220000",
+        "__v": 0
+    },
+    {
+        "_id": "6904af7bc74485405001a7e2",
+        "userName": "Swikriti Neupane",
+        "password": "$2b$10$.V2.LP1JG/fA7JP/kXAaBe8Z1PWm1SrBRhPCdX6KzWRW5B3luQzay",
+        "email": "swikriti@gmail.com",
+        "address": "Gatthaghar",
+        "phone": "9848003022",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/gq7fjuspo0ykmtjw0dsv",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914743/MERN_AUCTION_PLATFORM_USERS/gq7fjuspo0ykmtjw0dsv.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "001122334455",
+                "bankAccountName": "swikriti",
+                "bankName": "Nabil Bank"
+            },
+            "paypal": {
+                "paypalEmail": "swikriti@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 0,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-10-31T12:45:47.229000",
+        "__v": 0
+    },
+    {
+        "_id": "6904b02bc74485405001a805",
+        "userName": "Shrijal Neupane",
+        "password": "$2b$10$XaBWZ3YJDEVAJFbgRJdUbOKzeSg7m1CgClKwGIuYsZLtD/or5rM9m",
+        "email": "shrijal@gmail.com",
+        "address": "Thimi",
+        "phone": "0011223456",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg"
+        },
+        "role": "Bidder",
+        "unpaidCommission": 0,
+        "auctionsWon": 1,
+        "moneySpent": 4000,
+        "createdAt": "2025-10-31T12:48:43.372000",
+        "__v": 0
+    },
+    {
+        "_id": "690c892c1a2e034df500749a",
+        "userName": "Gita Neupane",
+        "password": "$2b$10$fwgPMsqhBI7xUaCcL/yVqeZonyBrXLeYqRS47Pqnvh.9U9E7YlMJW",
+        "email": "gita@gmail.com",
+        "address": "Kaushaltar",
+        "phone": "9812345678",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/gdamygxwnnw30zfsxvkb",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762429226/MERN_AUCTION_PLATFORM_USERS/gdamygxwnnw30zfsxvkb.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "001122334455",
+                "bankAccountName": "gita",
+                "bankName": "NIMB Bank"
+            },
+            "paypal": {
+                "paypalEmail": "gita@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 400,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-11-06T11:40:28.254000",
+        "__v": 0
+    },
+    {
+        "_id": "690c96221a2e034df50077e5",
+        "userName": "Sibu Neupane",
+        "password": "$2b$10$QUAHbls.TKGhjsS9jzL2H.ITgjCloTYNxx/Oi3LYBRnBSqljYCYGi",
+        "email": "sibu@gmail.com",
+        "address": "Kaushaltar",
+        "phone": "0011223344",
+        "profileImage": {
+            "public_id": "MERN_AUCTION_PLATFORM_USERS/raufi6j4fn08w6ac6xnt",
+            "url": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1762432544/MERN_AUCTION_PLATFORM_USERS/raufi6j4fn08w6ac6xnt.jpg"
+        },
+        "paymentMethods": {
+            "bankTransfer": {
+                "bankAccountNumber": "001122334455",
+                "bankAccountName": "sibu",
+                "bankName": "NIC Asia Bank"
+            },
+            "paypal": {
+                "paypalEmail": "sibu@gmail.com"
+            }
+        },
+        "role": "Auctioneer",
+        "unpaidCommission": 400,
+        "auctionsWon": 0,
+        "moneySpent": 0,
+        "createdAt": "2025-11-06T12:35:46.429000",
+        "__v": 0
+    }
+]

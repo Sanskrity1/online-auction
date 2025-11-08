@@ -1,0 +1,541 @@
+[
+    {
+        "_id": "68f3d96aefbfafe9a8ea726a",
+        "amount": 10000,
+        "bidder": {
+            "id": "68c61cbb8a350574ca48a6c8",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1757813947/MERN_AUCTION_PLATFORM_USERS/n2flqnsjohao31q1ye7b.jpg"
+        },
+        "auctionItem": "68f3d8beefbfafe9a8ea7249",
+        "__v": 0
+    },
+    {
+        "_id": "68f3da50efbfafe9a8ea7293",
+        "amount": 15000,
+        "bidder": {
+            "id": "68f3da45efbfafe9a8ea7284",
+            "userName": "Aarju Srestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760811588/MERN_AUCTION_PLATFORM_USERS/oqwdabjobstqiqtmq8u9.png"
+        },
+        "auctionItem": "68f3d8beefbfafe9a8ea7249",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f5864a05f93b1f6197bf",
+        "amount": 20,
+        "bidder": {
+            "id": "68f3da45efbfafe9a8ea7284",
+            "userName": "Aarju Srestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760811588/MERN_AUCTION_PLATFORM_USERS/oqwdabjobstqiqtmq8u9.png"
+        },
+        "auctionItem": "68f3f5594a05f93b1f6197ad",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f59a4a05f93b1f6197d5",
+        "amount": 30,
+        "bidder": {
+            "id": "68c61cbb8a350574ca48a6c8",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1757813947/MERN_AUCTION_PLATFORM_USERS/n2flqnsjohao31q1ye7b.jpg"
+        },
+        "auctionItem": "68f3f5594a05f93b1f6197ad",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f6e7e83136c6cbc3cdaf",
+        "amount": 100,
+        "bidder": {
+            "id": "68f3f6cae83136c6cbc3cd8f",
+            "userName": "arju",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760818889/MERN_AUCTION_PLATFORM_USERS/ed4odhuewghchugtohsx.png"
+        },
+        "auctionItem": "68f3f5594a05f93b1f6197ad",
+        "__v": 0
+    },
+    {
+        "_id": "68f3f9f8a02a5518621ed434",
+        "amount": 300,
+        "bidder": {
+            "id": "68f3f6cae83136c6cbc3cd8f",
+            "userName": "arju",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760818889/MERN_AUCTION_PLATFORM_USERS/ed4odhuewghchugtohsx.png"
+        },
+        "auctionItem": "68f3f889a02a5518621ed412",
+        "__v": 0
+    },
+    {
+        "_id": "68f3fa11a02a5518621ed452",
+        "amount": 200,
+        "bidder": {
+            "id": "68f3da45efbfafe9a8ea7284",
+            "userName": "Aarju Srestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760811588/MERN_AUCTION_PLATFORM_USERS/oqwdabjobstqiqtmq8u9.png"
+        },
+        "auctionItem": "68f3f889a02a5518621ed412",
+        "__v": 0
+    },
+    {
+        "_id": "68f3fec97d576d169f7f2961",
+        "amount": 1000,
+        "bidder": {
+            "id": "68f3f6cae83136c6cbc3cd8f",
+            "userName": "arju",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1760818889/MERN_AUCTION_PLATFORM_USERS/ed4odhuewghchugtohsx.png"
+        },
+        "auctionItem": "68f3fe437d576d169f7f294d",
+        "__v": 0
+    },
+    {
+        "_id": "6904988307987eee822c4831",
+        "amount": 6000,
+        "bidder": {
+            "id": "6904985107987eee822c481f",
+            "userName": "Rajiv Dahal",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "690498a307987eee822c4849",
+        "amount": 6500,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "690498dd07987eee822c487d",
+        "amount": 7000,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "690498fe07987eee822c489d",
+        "amount": 10000,
+        "bidder": {
+            "id": "6904976e07987eee822c4812",
+            "userName": "Samikshya Mudvari",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "6904995e07987eee822c48ca",
+        "amount": 8000,
+        "bidder": {
+            "id": "6904995107987eee822c48af",
+            "userName": "Arju Shrestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "690499f407987eee822c48ff",
+        "amount": 8500,
+        "bidder": {
+            "id": "690499df07987eee822c48de",
+            "userName": "Subu Karanjit",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "69049a1e07987eee822c4931",
+        "amount": 11100,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "69049769160ccd0e1c7c6faa",
+        "__v": 0
+    },
+    {
+        "_id": "6904a7ced0e1e1117272508d",
+        "amount": 7100,
+        "bidder": {
+            "id": "6904995107987eee822c48af",
+            "userName": "Arju Shrestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "auctionItem": "69049809160ccd0e1c7c6fb9",
+        "__v": 0
+    },
+    {
+        "_id": "6904a7fed0e1e111727250b6",
+        "amount": 7300,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "69049809160ccd0e1c7c6fb9",
+        "__v": 0
+    },
+    {
+        "_id": "6904a8d7d0e1e1117272512a",
+        "amount": 8100,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "69049809160ccd0e1c7c6fb9",
+        "__v": 0
+    },
+    {
+        "_id": "6904a933d0e1e11172725179",
+        "amount": 9200,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "69049809160ccd0e1c7c6fb9",
+        "__v": 0
+    },
+    {
+        "_id": "6904aa2cd0e1e111727252c9",
+        "amount": 11000,
+        "bidder": {
+            "id": "690499df07987eee822c48de",
+            "userName": "Subu Karanjit",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "auctionItem": "69049809160ccd0e1c7c6fb9",
+        "__v": 0
+    },
+    {
+        "_id": "6904b051c74485405001a82b",
+        "amount": 4000,
+        "bidder": {
+            "id": "6904b02bc74485405001a805",
+            "userName": "Shrijal Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b081c74485405001a846",
+        "amount": 1300,
+        "bidder": {
+            "id": "6904995107987eee822c48af",
+            "userName": "Arju Shrestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b099c74485405001a862",
+        "amount": 1400,
+        "bidder": {
+            "id": "690499df07987eee822c48de",
+            "userName": "Subu Karanjit",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b0aec74485405001a87c",
+        "amount": 1600,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b0c6c74485405001a8a3",
+        "amount": 1650,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b0dec74485405001a8cd",
+        "amount": 1700,
+        "bidder": {
+            "id": "6904976e07987eee822c4812",
+            "userName": "Samikshya Mudvari",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b0fbc74485405001a8fe",
+        "amount": 1800,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6904b118c74485405001a932",
+        "amount": 2000,
+        "bidder": {
+            "id": "6904985107987eee822c481f",
+            "userName": "Rajiv Dahal",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg"
+        },
+        "auctionItem": "690499af160ccd0e1c7c6fec",
+        "__v": 0
+    },
+    {
+        "_id": "6906ca21b1947451e9bc1788",
+        "amount": 13000,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "690492e1160ccd0e1c7c6f4e",
+        "__v": 0
+    },
+    {
+        "_id": "690c8a111a2e034df50074d2",
+        "amount": 11000,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "6904afbdc74485405001a7e9",
+        "__v": 0
+    },
+    {
+        "_id": "690c8a321a2e034df50074ee",
+        "amount": 12000,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "690492e1160ccd0e1c7c6f4e",
+        "__v": 0
+    },
+    {
+        "_id": "690c8a641a2e034df5007501",
+        "amount": 1200,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "6904959e07987eee822c47eb",
+        "__v": 0
+    },
+    {
+        "_id": "690c8b401a2e034df500755f",
+        "amount": 13100,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "690492e1160ccd0e1c7c6f4e",
+        "__v": 0
+    },
+    {
+        "_id": "690c922a1a2e034df500766c",
+        "amount": 5000,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c924e1a2e034df500768e",
+        "amount": 5100,
+        "bidder": {
+            "id": "6904995107987eee822c48af",
+            "userName": "Arju Shrestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c92771a2e034df50076ab",
+        "amount": 5300,
+        "bidder": {
+            "id": "690499df07987eee822c48de",
+            "userName": "Subu Karanjit",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c92e51a2e034df50076db",
+        "amount": 6000,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c92fa1a2e034df5007702",
+        "amount": 7000,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c930e1a2e034df500772c",
+        "amount": 8000,
+        "bidder": {
+            "id": "6904976e07987eee822c4812",
+            "userName": "Samikshya Mudvari",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif"
+        },
+        "auctionItem": "690c89bf1a2e034df50074a5",
+        "__v": 0
+    },
+    {
+        "_id": "690c94861a2e034df5007780",
+        "amount": 14000,
+        "bidder": {
+            "id": "6904985107987eee822c481f",
+            "userName": "Rajiv Dahal",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg"
+        },
+        "auctionItem": "690492e1160ccd0e1c7c6f4e",
+        "__v": 0
+    },
+    {
+        "_id": "690c94ae1a2e034df50077a7",
+        "amount": 15000,
+        "bidder": {
+            "id": "6904b02bc74485405001a805",
+            "userName": "Shrijal Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg"
+        },
+        "auctionItem": "690492e1160ccd0e1c7c6f4e",
+        "__v": 0
+    },
+    {
+        "_id": "690c972e1a2e034df5007824",
+        "amount": 2000,
+        "bidder": {
+            "id": "6904971407987eee822c480a",
+            "userName": "Grishma Shiwakoti",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908497/MERN_AUCTION_PLATFORM_USERS/iyujpm4ltzuluq9qhj3n.avif"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97421a2e034df500783a",
+        "amount": 3000,
+        "bidder": {
+            "id": "690496b607987eee822c4802",
+            "userName": "Kriti Bhattarai",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908402/MERN_AUCTION_PLATFORM_USERS/dtv4mqgi1t9r4xkv4dna.avif"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97551a2e034df5007855",
+        "amount": 3500,
+        "bidder": {
+            "id": "6904976e07987eee822c4812",
+            "userName": "Samikshya Mudvari",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908587/MERN_AUCTION_PLATFORM_USERS/hrpyzlzmux4jughxtark.avif"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97721a2e034df5007877",
+        "amount": 5000,
+        "bidder": {
+            "id": "6904985107987eee822c481f",
+            "userName": "Rajiv Dahal",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761908813/MERN_AUCTION_PLATFORM_USERS/xv1dscwztpzc16rzflef.jpg"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97891a2e034df500789c",
+        "amount": 6000,
+        "bidder": {
+            "id": "6904b02bc74485405001a805",
+            "userName": "Shrijal Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761914919/MERN_AUCTION_PLATFORM_USERS/wtxi9nu2o628ziezlygy.jpg"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c979f1a2e034df50078c8",
+        "amount": 6500,
+        "bidder": {
+            "id": "6904995107987eee822c48af",
+            "userName": "Arju Shrestha",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909069/MERN_AUCTION_PLATFORM_USERS/vdyrnelmu147rinxu9ae.jpg"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97b41a2e034df50078f8",
+        "amount": 7000,
+        "bidder": {
+            "id": "690499df07987eee822c48de",
+            "userName": "Subu Karanjit",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761909211/MERN_AUCTION_PLATFORM_USERS/zuy2n8ocniyucahp5s5r.jpg"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    },
+    {
+        "_id": "690c97cc1a2e034df500792c",
+        "amount": 8000,
+        "bidder": {
+            "id": "6904926907987eee822c47b5",
+            "userName": "Sanskriti Neupane",
+            "profileImage": "https://res.cloudinary.com/dqz5lr2z8/image/upload/v1761907301/MERN_AUCTION_PLATFORM_USERS/o2u63q5n1mg9i2ufdsq3.jpg"
+        },
+        "auctionItem": "690c96901a2e034df50077ee",
+        "__v": 0
+    }
+]

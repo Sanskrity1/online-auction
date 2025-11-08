@@ -2,6 +2,7 @@ import React from "react";
 import { useSelector } from "react-redux";
 import { Link } from "react-router-dom";
 import FeaturedAuctions from "./home-sub-components/FeaturedAuctions";
+import RecommendedAuctions from "./home-sub-components/RecommendedAuctions";
 import UpcomingAuctions from "./home-sub-components/UpcomingAuctions";
 import Leaderboard from "./home-sub-components/Leaderboard";
 import Spinner from "@/custom-components/Spinner";
@@ -74,6 +75,7 @@ const Home = () => {
           </div>
         </div>
         <FeaturedAuctions />
+        <RecommendedAuctions />  
         <UpcomingAuctions />
         <Leaderboard />
       </section>
